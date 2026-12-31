@@ -326,8 +326,8 @@ label {
         /* === YOUR CURRENT SCRIPT WITH EXPIRATION ADDED === */
 
         // ==================== EXPIRATION DATE PROTECTION ====================
-        // This app will stop working after December 31, 2026
-        const EXPIRATION_DATE = new Date("2026-12-31");
+        // This app will stop working after January 31, 2027
+        const EXPIRATION_DATE = new Date("2027-1-31");
 
         function checkExpiration() {
             const today = new Date();
@@ -338,7 +338,7 @@ label {
                     <div style="max-width:800px; margin:100px auto; padding:40px; text-align:center; font-family:'Times New Roman', serif; background:#fff; border:3px solid #dc3545; border-radius:8px; box-shadow:0 4px 20px rgba(0,0,0,0.2);">
                         <h1 style="color:#dc3545; font-size:32px;">This version has expired</h1>
                         <p style="font-size:20px; margin:30px 0 20px;">Please contact Aaron Griffin for an updated version of the Synopsis Generator.</p>
-                        <p style="font-size:18px; color:#555;">Expiration Date: December 31, 2026</p>
+                        <p style="font-size:18px; color:#555;">Expiration Date: January 31, 2027</p>
                     </div>
                 `;
                 return true; // expired
